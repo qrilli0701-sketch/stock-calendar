@@ -21,7 +21,9 @@
    "key": true,
    "detail": "성명서 발표 후 30분 뒤 의장 기자회견",
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "filtered": false
+   "filtered": false,
+   "result": "📰 연준 3개월만에 또 0.25%p 금리 인상",
+   "result_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsdXI0akJOOV9nOWpmdnBoa0RvMEdtLWJ4azQtZzVFWjdIbEwtcVNSNGNZamp3SVZhMXpYeUUwU0Vwemw4TGxuYXNZNjlpWW1WSVpGV29td1FJY29vUUNQQ0Fn0gFkQVVfeXFMUF84SlFvN2Jid2JSOVdDTEpNN1Z6Q2lEeGF4VUY5SFVmM0hiVE9fXzlqZFpGTjRsR2F6TzY3ckxKNEJGb2dtVXpsLUdZamdKWVFObzFTanJiaU92ZlFTS3hrTTgwNA?oc=5"
   },
   {
    "date": "2026-12-10",
@@ -35,7 +37,9 @@
    "rank": 7,
    "url": "https://www.nasdaq.com/market-activity/stocks/avgo/earnings",
    "filtered": false,
-   "filter_reason": "미국 시총 8위"
+   "filter_reason": "미국 시총 8위",
+   "result": "EPS $3.91 (예상 $3.89) 부합 +0% · 매출 $35.4B",
+   "result_url": "https://www.nasdaq.com/market-activity/stocks/avgo/earnings"
   },
   {
    "date": "2026-12-11",
