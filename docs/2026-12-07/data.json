@@ -53,7 +53,9 @@
    "rank": 21,
    "url": "https://www.nasdaq.com/market-activity/stocks/cost/earnings",
    "filtered": false,
-   "filter_reason": "미국 시총 22위"
+   "filter_reason": "미국 시총 22위",
+   "result": "EPS $4.93 (예상 $5.02) 부합 -2% · 매출 $75.8B",
+   "result_url": "https://www.nasdaq.com/market-activity/stocks/cost/earnings"
   }
  ],
  "sources": [
