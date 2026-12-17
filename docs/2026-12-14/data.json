@@ -37,7 +37,9 @@
    "key": false,
    "detail": "미 동부 8:30 발표 · Advance Monthly Sales for Retail and Food Services",
    "url": "https://fred.stlouisfed.org/release?rid=9",
-   "filtered": false
+   "filtered": false,
+   "result": "소매판매 0.0% (직전 0.3%, 2026-11 기준)",
+   "result_url": "https://fred.stlouisfed.org/release?rid=9"
   },
   {
    "date": "2026-12-18",
