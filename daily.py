@@ -103,25 +103,78 @@ def market_tile(path, name, prefix="", suffix="", digits=2):
             "spark": vals, "url": f"https://m.stock.naver.com/marketindex/{path.split('/')[0]}/{path.split('/')[1]}"}
 
 
+# WTI·금은 네이버 marketindex prices가 401(로그인 필요)라 1개월 추이는 야후 파이낸스 일봉으로 받는다.
+COMMODITY_YAHOO = {"energy/CLcv1": "CL=F", "metals/GCcv1": "GC=F"}
+
+
+def yahoo_closes(symbol):
+    """야후 파이낸스 일봉 종가 → [(YYYY-MM-DD, 종가)] 오래된 순."""
+    d = get_retry(f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}",
+                  params={"range": "2mo", "interval": "1d"}, headers=UA, tries=2, timeout=20).json()
+    r = d["chart"]["result"][0]
+    q = r["indicators"]["quote"][0]
+    return [(datetime.fromtimestamp(t, KST).strftime("%Y-%m-%d"), float(c))
+            for t, c in zip(r["timestamp"], q["close"]) if c is not None]
+
+
+def commodity_tile(path, name, prefix="", suffix="", digits=2):
+    url = f"https://m.stock.naver.com/marketindex/{path.split('/')[0]}/{path.split('/')[1]}"
+    try:
+        rows = yahoo_closes(COMMODITY_YAHOO[path])
+    except Exception as e:
+        print(f"[실패] 야후 일봉 {path}: {e}", file=sys.stderr)
+        rows = []
+    if len(rows) >= 2:
+        vals = [v for _, v in rows[-SPARK_N:]]
+        return {"name": name, "value": f"{prefix}{vals[-1]:,.{digits}f}{suffix}",
+                "chg": round((vals[-1] / vals[-2] - 1) * 100, 2), "at": rows[-1][0], "spark": vals, "url": url}
+    # 야후가 안 되면 네이버 기본 시세(현재가·전일)만이라도
+    d = get_retry(f"https://api.stock.naver.com/marketindex/{path}", headers=UA, tries=2).json()
+    prev = pct({x["code"]: x["value"] for x in d.get("marketIndexTotalInfos", [])}["lastClosePrice"])
+    last = pct(d["closePrice"])
+    return {"name": name, "value": f"{prefix}{last:,.{digits}f}{suffix}",
+            "chg": round((last / prev - 1) * 100, 2), "at": d["localTradedAt"][:10], "spark": [], "url": url}
+
+
+def kr_index_tile(code, name, url):
+    return dict(index_tile("domestic/index", code, name, url), flow=kr_flow(code))
+
+
 def markets():
+    """시장 지표 타일. 타일 하나가 실패해도 나머지는 그대로 싣는다."""
     nv = "https://m.stock.naver.com"
-    return {
-        "us": [index_tile("foreign/index", ".INX", "S&P500", f"{nv}/worldstock/index/.INX"),
-               index_tile("foreign/index", ".IXIC", "나스닥", f"{nv}/worldstock/index/.IXIC"),
-               index_tile("foreign/index", ".DJI", "다우", f"{nv}/worldstock/index/.DJI"),
-               index_tile("foreign/index", ".VIX", "VIX", f"{nv}/worldstock/index/.VIX")],
-        "kr": [dict(index_tile("domestic/index", "KOSPI", "코스피", f"{nv}/domestic/index/KOSPI"), flow=kr_flow("KOSPI")),
-               dict(index_tile("domestic/index", "KOSDAQ", "코스닥", f"{nv}/domestic/index/KOSDAQ"), flow=kr_flow("KOSDAQ"))],
-        "fx": [market_tile("exchange/FX_USDKRW", "원/달러"),
-               index_tile("foreign/index", ".DXY", "달러인덱스", f"{nv}/worldstock/index/.DXY"),
-               market_tile("exchange/FX_JPYKRW", "원/100엔"),
-               market_tile("exchange/FX_CNYKRW", "원/위안"),
-               market_tile("exchange/FX_EURKRW", "원/유로")],
-        "rates": [market_tile("bond/US10YT=RR", "미 10년물", suffix="%"),
-                  market_tile("energy/CLcv1", "WTI", prefix="$"),
-                  market_tile("metals/GCcv1", "금", prefix="$", digits=0)],
-        "crypto": [crypto_tile("BTC-USD", "비트코인"), crypto_tile("ETH-USD", "이더리움")],
+
+    def safe(name, fn, *a, **kw):
+        try:
+            return fn(*a, **kw)
+        except Exception as e:
+            print(f"[실패] 시장 지표 '{name}': {e}", file=sys.stderr)
+            return None
+
+    def rows(*items):
+        return [t for t in items if t]
+
+    out = {
+        "us": rows(safe("S&P500", index_tile, "foreign/index", ".INX", "S&P500", f"{nv}/worldstock/index/.INX"),
+                   safe("나스닥", index_tile, "foreign/index", ".IXIC", "나스닥", f"{nv}/worldstock/index/.IXIC"),
+                   safe("다우", index_tile, "foreign/index", ".DJI", "다우", f"{nv}/worldstock/index/.DJI"),
+                   safe("VIX", index_tile, "foreign/index", ".VIX", "VIX", f"{nv}/worldstock/index/.VIX")),
+        "kr": rows(safe("코스피", kr_index_tile, "KOSPI", "코스피", f"{nv}/domestic/index/KOSPI"),
+                   safe("코스닥", kr_index_tile, "KOSDAQ", "코스닥", f"{nv}/domestic/index/KOSDAQ")),
+        "fx": rows(safe("원/달러", market_tile, "exchange/FX_USDKRW", "원/달러"),
+                   safe("달러인덱스", index_tile, "foreign/index", ".DXY", "달러인덱스", f"{nv}/worldstock/index/.DXY"),
+                   safe("원/100엔", market_tile, "exchange/FX_JPYKRW", "원/100엔"),
+                   safe("원/위안", market_tile, "exchange/FX_CNYKRW", "원/위안"),
+                   safe("원/유로", market_tile, "exchange/FX_EURKRW", "원/유로")),
+        "rates": rows(safe("미 10년물", market_tile, "bond/US10YT=RR", "미 10년물", suffix="%"),
+                      safe("WTI", commodity_tile, "energy/CLcv1", "WTI", prefix="$"),
+                      safe("금", commodity_tile, "metals/GCcv1", "금", prefix="$", digits=0)),
+        "crypto": rows(safe("비트코인", crypto_tile, "BTC-USD", "비트코인"),
+                       safe("이더리움", crypto_tile, "ETH-USD", "이더리움")),
     }
+    if not any(out.values()):
+        raise RuntimeError("모든 시장 지표를 불러오지 못했습니다")
+    return out
 
 
 def crypto_tile(product, name):
