@@ -22,3 +22,4 @@
 - `events.json`: 직접 넣는 일정 (금통위, FOMC 등)
 - 실행: `.venv/bin/python daily.py build --date 2026-10-20` (로컬 Mac은 설치된 크롬으로 캡처)
 - 자동 실행: `.github/workflows/weekly.yml` (월~금 07:00, 월요일 발송), `daily.yml` (월~토 07:30 발송)
+- 데일리는 맥의 launchd(`mac/trigger.sh`, 월 07:15·화~토 07:22)가 깨우고, GitHub 예약은 예비다. 그날 이미 보냈으면 예약 실행은 건너뛴다.

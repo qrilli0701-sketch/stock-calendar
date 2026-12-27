@@ -1,6 +1,9 @@
 name: 데일리 브리핑
 
 on:
+  # 평소에는 맥이 아침에 이 워크플로를 직접 깨웁니다 (mac/trigger.sh, launchd).
+  # GitHub 예약은 몇 시간씩 밀리므로 맥이 꺼져 있던 날을 위한 예비입니다.
+  # 맥이 이미 보낸 날은 check 작업이 확인하고 예약 실행을 건너뜁니다.
   schedule:
     - cron: "30 22 * * 0-5"   # 월~토 오전 7시 30분 (한국 시간)
   workflow_dispatch:
@@ -9,6 +12,10 @@ on:
         description: "텔레그램으로 보내기"
         type: boolean
         default: true
+      once:
+        description: "오늘 이미 보냈으면 건너뛰기 (맥 자동 실행용)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,7 +27,39 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      sent: ${{ steps.sent.outputs.sent }}
+    steps:
+      - name: 오늘 브리핑을 이미 보냈는지 확인
+        id: sent
+        if: ${{ github.event_name == 'schedule' || inputs.once }}
+        continue-on-error: true      # 확인에 실패하면 거르지 않고 보낸다
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 가장 최근의 오전 7시(KST = 22시 UTC) 이후 실행 중 텔레그램 발송까지 성공한 것이 있는지 본다
+          now=$(date -u +%s)
+          since=$(date -u -d "@$(( (now - 79200) / 86400 * 86400 + 79200 ))" +%FT%TZ)
+          for id in $(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml/runs" \
+                        -f created=">=$since" -f per_page=30 --jq '.workflow_runs[].id'); do
+            [ "$id" = "$GITHUB_RUN_ID" ] && continue
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs" \
+                  --jq '[.jobs[].steps[]? | select(.name == "텔레그램 발송" and .conclusion == "success")] | length')
+            if [ "$n" -gt 0 ]; then
+              echo "이미 보냄: 실행 $id"
+              echo "sent=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          echo "$since 이후 보낸 기록 없음"
+
   build:
+    needs: check
+    if: ${{ !cancelled() && needs.check.outputs.sent != 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -39,6 +78,15 @@ jobs:
           sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji fonts-noto-cjk
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
+      - name: 이번 주 캘린더가 아직 없으면 먼저 생성 (월요일 아침)
+        continue-on-error: true
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          OPENDART_API_KEY: ${{ secrets.OPENDART_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: |
+          monday=$(TZ=Asia/Seoul date -d "-$(( $(TZ=Asia/Seoul date +%u) - 1 )) days" +%F)
+          [ -f "docs/$monday/data.json" ] || python calendar_bot.py build
       - name: 브리핑 생성
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
