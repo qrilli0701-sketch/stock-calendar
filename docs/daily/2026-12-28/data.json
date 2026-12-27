@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_at": "2026-12-28 00:42",
+ "updated_at": "2026-12-28 07:37",
  "window": [
   "2026-12-26T07:30:00+09:00",
   "2026-12-28T07:30:00+09:00"
@@ -461,8 +461,8 @@
   "crypto": [
    {
     "name": "비트코인",
-    "value": "$49,922",
-    "chg": 1.25,
+    "value": "$49,515",
+    "chg": 0.43,
     "at": "2026-12-27",
     "spark": [
      46390.51,
@@ -486,14 +486,14 @@
      49181.35,
      49873.28,
      49303.86,
-     49922.15
+     49515.36
     ],
     "url": "https://www.coinbase.com/price/btc"
    },
    {
     "name": "이더리움",
-    "value": "$1,595",
-    "chg": 1.1,
+    "value": "$1,579",
+    "chg": 0.07,
     "at": "2026-12-27",
     "spark": [
      1430.81,
@@ -517,7 +517,7 @@
      1559.99,
      1588.06,
      1578.12,
-     1595.42
+     1579.27
     ],
     "url": "https://www.coinbase.com/price/eth"
    }
@@ -2572,19 +2572,19 @@
    ],
    "news": [
     {
-     "title": "현대차그룹ETF 뜀박질…아틀라스 호재 올라탔다",
-     "source": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80UThDRl90Y1FpWVkwbEN3aUh3RHMxdUQ1YXdCSDJiSGcwU1RoQzZQbUwyc1BaNDQ1RTJxQzNYbEF4ajRXRHM0VTlhZU9UMHFhS0dpTzN6cXdMUQ?oc=5"
+     "title": "현대차 로봇 ETF 15.5% 급등…자산 79%는 자동차 3사",
+     "source": "OBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjOU9JQUtzbWJsa29TbWpLZGw3eWlaZDNNUmtKNnlhb29JcTFzMTBqTFdUd19WNVFRYmZDOE5qRUVENEE0NDFsc2Fmc3NqLWlwZUlMRFI0TWJYRVowMHhQN2NJaUtPYVNaeEE?oc=5"
     },
     {
-     "title": "이재용 계약에 관심 후끈...이번에도 '현대차' 선택 [자막뉴스]",
-     "source": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JY29ZWmlqMjBObERja3A4YUxKb210T1E0WnJYbmhWRm42ejRhT3hGVFEzRFZfejBCUnpRV1F6UzFBM3hreWo2MWEtV1lHVmRJTWJVU2U0WG45RXZsckxnR3VNbFV0Z1dlUVlvdmpSN2VaTDZaQVE?oc=5"
+     "title": "웨이모, 현대차 아이오닉5 자율주행 시험…중국산 로보택시 대체할까 [오토노머스 크로니클]",
+     "source": "대한경제",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kT3owY25fX0tkM19ranNENlRrV3ZjM1dUZHMyMFBfd3V5bm9hdm0yN3N2aGtfWlV0WDdRYmw3NnpXSU5oSDNfZUxBM2hiLXBRZ2tyUjFTTHpmNXdxYzY1OEhQVEdfbG9Mbmc3V3VZRFd6NE0?oc=5"
     },
     {
-     "title": "전남광주통합특별시, GGM 경쟁력 높여 현대차 추가 투자 뒷받침 > 뉴스",
-     "source": "더코리아",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IQUNEOEQwWjNId2JKcHdrYlJaRmpONlZGX09NTGM5aG94UXNhTzg5MVl4ZzdtQ2dBZ2RTTnFOZjRWcURCX1A1UFZ0bw?oc=5"
+     "title": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
+     "source": "데일리25",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5"
     }
    ]
   },
@@ -2703,9 +2703,9 @@
    "url": "https://m.stock.naver.com/domestic/stock/012330",
    "news": [
     {
-     "title": "26.5m 최장 거리 버저비터 터졌다… ‘꼴찌’ 현대모비스, SK에 86-79 승리하고 ‘활짝’",
-     "source": "동아일보",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qRnlLb3BsOVI0TzlvRlpUMW1tT1pEeXNWWlhHRTNsVkVQQzlLYUVTVFl5S0hxR3VQQnBuZVVwUWJjYWpmVkdLa0JCT1VaOUd6ZWdIeGNXeGtGTU5ieUt1UElIcjBTdkN3QmphR0xDdUNJWVJ20gFmQVVfeXFMTm0xOWFhWVZTT0lWYzZXbEY3MjV2TWVEMGtmdUpBeUZ5bTFQRnQ4V0d1UUhhVW5ZZXhEUTl5eF9OLU9FT3YzcjZ2Q25ORVpwU3BEM1RfOHU1OHhuZ1o4Q3lRUGIyRFBR?oc=5"
+     "title": "[게임 리포트] 현대모비스와 동행 마친 스펠맨, 53일간 보여준 임팩트",
+     "source": "바스켓코리아",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tOGt2cGdOekFXWnJVUVBNQnR2LVRrTmZxOS0yNmo5VS1XVTdjMmlYZDVPM2hwSVAxTHNkVTAzZ0pCYjJ5N0hXT0hmWmxLVU5PRWlseURnWUd1czBPRExIWFZ2WWhxTUdhY2diLW1GeFRzUQ?oc=5"
     },
     {
      "title": "아직은 꼴찌지만…26.5ｍ 최장거리 버저비터에 웃은 현대모비스",
@@ -2713,9 +2713,9 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFa1NUdDNpWHhGbUlfRDNyVW1BN1NzQ0Z1V2syUm4yekJQaV81V3hSeDM4dGVLYUx6SFB5M2ZtSm1zSDR1eFNOLUZRbGwtWk4wQm5TRklxak9BbkXSAWBBVV95cUxPMS12WEFoRlZmQzJjRGdLS2NDZV9iZ1dyTS1LMVA1dnk3UUZMZGlIemFXcUlzb3d3NkRuaUJoOGRrZnZ2aDFyMVFDOGRZaHhCTTFsWWJzLTJmY1RYUDlmNDU?oc=5"
     },
     {
-     "title": "26.5m 3점슛...현대모비스 베즐리, 잠실 SK전서 프로농구 역대 최장거리포",
-     "source": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazFVanVVcmZFRFhiazdHY0Q1TDl3ZzNNcm9OM2s0cGEyWEpYXzRPeGtteW5SUkQ5a2dST3NHeGMzN0VLbUdIZy1ld2xGWDNITmpQZnlodXJEV240MTBrREQxVEQwdDU5TnhuM3FvS0FmMEp4Zzg0TEQyU29sMElnekxXT2tCUQ?oc=5"
+     "title": "26.5m 최장 거리 버저비터 터졌다… ‘꼴찌’ 현대모비스, SK에 86-79 승리하고 ‘활짝’",
+     "source": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qRnlLb3BsOVI0TzlvRlpUMW1tT1pEeXNWWlhHRTNsVkVQQzlLYUVTVFl5S0hxR3VQQnBuZVVwUWJjYWpmVkdLa0JCT1VaOUd6ZWdIeGNXeGtGTU5ieUt1UElIcjBTdkN3QmphR0xDdUNJWVJ20gFmQVVfeXFMTm0xOWFhWVZTT0lWYzZXbEY3MjV2TWVEMGtmdUpBeUZ5bTFQRnQ4V0d1UUhhVW5ZZXhEUTl5eF9OLU9FT3YzcjZ2Q25ORVpwU3BEM1RfOHU1OHhuZ1o4Q3lRUGIyRFBR?oc=5"
     }
    ]
   },
@@ -2776,19 +2776,19 @@
    "url": "https://m.stock.naver.com/domestic/stock/066570",
    "news": [
     {
+     "title": "\"큰 기대 없었는데 더 사둘까\"…가전 명가 변신에 개미 '술렁' [투자톡]",
+     "source": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KMXRoRVVxWEt6YkFNRlBJUzJBNWpDQVZweW9WWmhjRXBna2dibmNkV20wYWlvTlU1QllUTEV6ZjFwWmh5TW1YU2VmTXlyRG5DU0VKU1JybUNJZw?oc=5"
+    },
+    {
+     "title": "LG전자, B2B AI홈 ‘씽큐 프로’ 글로벌 확대..한국·유럽 시장 도전장",
+     "source": "데일리카",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14NnJuUlkwZFJ1WnlCdlJZZGlaeVV2dnZwa0t5bDBCYXlkdGVaREZScmo5MkVLalF3ZHQ4UkJwb0VwbWxhWC03T2paWTBfODhOeVNVa2hneFF4b0dFWjF4ejJDNzNvRno4ZXFzc3FSYnVvZlFZa2c?oc=5"
+    },
+    {
      "title": "LG전자 ‘씽큐 프로’, 국내·유럽시장 확대",
      "source": "경남신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHQlpYWWotcW4zZXpLZzJxajF1akVJTkcyWEJjMllOOWpaSVozSDdkY21XLUVDbk5kTHRab2NMcmN0eG5aWHVvdmFZa1IwSkt5VlV2UktSOGpDUQ?oc=5"
-    },
-    {
-     "title": "기업용 AI 홈 솔루션 LG전자 ‘씽큐 프로’ 북미 공급 2500가구 ↑",
-     "source": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyaXVVMkVwUUpnYTdEcGMtZENTUjVVdEc1LWlQc1haSk9OVUdhZXhhWWhXRFIwVk9fUzYzbFhhbmR5bVg4eXdYTkt0VjNzR0psc2pZZmpVTEZoRmpsaUpN0gFfQVVfeXFMUDJpdVUyRXBRSmdhN0RwYy1kQ1NSNVV0RzUtaVBzWFpKT05VR2FleGFZaFdEUjBWT19TNjNsWGFuZHltWDh5d1hOS3RWM3NHSmxzallmalVMRmhGamxpSk0?oc=5"
-    },
-    {
-     "title": "LG전자, B2B AI홈 솔루션 한국·유럽으로 확대",
-     "source": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94c2ZYU0F2RmxUVW1GcnVVeGxWdTVMaF9vR0luWFhTY0pRVXFVMG5zZUt6R2V6RFI2SlZIVTZDSVdZNHZybW5Gd0ZMcV8tWXkzZVBfa0MtTmZXREpF?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OODVSU1d3eHhtSVRQLUdZVUFySWczaWt6YlJKOWd4T2U2QVBuMXlVR0lQZHpSYzd5enV1OEExNDYxMkFpSzNRSkQzdkRZZTVRWkZWSWg4TEI?oc=5"
     }
    ]
   },
@@ -2824,9 +2824,9 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVU1Qi02N1plSGd1N2RWVHA1UDk1ZHZkTkowOHpsYVprOFVrYUJGN3dHSDJPX25PSmpqQnYwcVFObEppTEpLUGtXUXE4Q2VvaXN6ZGI2Q2JYamZRUGFhaTR0WlNhaWZhQ2xjUXFzNU9kSzJFWURTTFBmZVYtZ3hCSQ?oc=5"
     },
     {
-     "title": "AI데이터센터 공조大戰…빅딜의 삼성 vs 기술의 LG",
-     "source": "한국금융신문",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCV1NaZVU5RE8zX2xEUlUzQWppdENsRzJrd3NGNHVOYmZGT3VpdTM5Z2pWcWdpallBWmlfVUxjbjk5WktlLUFxR0hvSkJyMldjUWZXVFJqbUZzOWpWUlpQeDhUNWJwTmdFVzBhWm9sY2ZPRGVpRHdZdElhMjY?oc=5"
+     "title": "엔키화이트햇(0091L0)눌릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
+     "source": "ThinkPool",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jODVPdEhlNnNBaFdhajBNWHIxMXVGQlluYkNRSmxZWkdtVTNPVzJWZ3h3ZUVxRDRNX0xuUENfU1B0UXVvclVfbm43VjJuX3l5TVE0R1NTRDZuUXpi?oc=5"
     }
    ]
   },
@@ -2878,14 +2878,14 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pZl9fMHpOLUQzS1oyQTFHeFJaQXpLTUwxRGo5SXd4bnJRMENtOW9ES0ozMHM2MXkzZHB6UGlfUHN1R3BUdFZDamZoYmt1ZmtpdjZGNDBIUGxsMEgyeG9XUXlhbjhzZWxwa19id01FN1pUdTFwbnk3WWNLQnI?oc=5"
     },
     {
-     "title": "아연에만 기대지 않는다…최윤범의 ‘주기율표 룰렛’",
-     "source": "이코노미스트",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSOVBqMTNjb3dvaFFiM3YyY0lDV3loUjNzcXphLTU4bGhUbk9mdEQtVkZ1cVhadnU0eUNJOU92eEFfQjZJU3F0Ry1yWWtWR1Q4bG1KajBfeXU2UHQ3MGhYMEln?oc=5"
+     "title": "페로타임즈 손바닥뉴스 12월28일(월)",
+     "source": "페로타임즈",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtLTNLVUw4d2g3SjNucWozQlFtT2tsUTdZeVNvd0l5RFNGRXpHRE04Z2Zibm9TN09EVVdsQzE5Rnk1OHEzOVJDODZMVXlkVVlkcy0yTVhfd0RXdVdqOHRJSU80NFFiZEdRMm9Oeg?oc=5"
     },
     {
-     "title": "희토류주 유니온머티리얼·삼화전자·LS에코에너지 두 자릿수 하락…고려아연 8%대",
-     "source": "CBC뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WYXB0V00wZHBRSGRMaVF6UlQ4M1lIeERaelFiN0tMM2JBMDJRXzEtWGJEY3Jzc093V0VtRGdTZjR3ZHlkdXd6c1N0VjRUUmVlc2xKX2ZwNS1xMjJ2emhTYTJSMUxwaE9I?oc=5"
+     "title": "SK하이닉스·삼성전자 또 3,000억 던진 외국인! 오늘의 양매수 TOP 10 종목 (12.24)",
+     "source": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmpFMWg5OFYzZVBqTzVXQkZTZ2FQbGZYS3R0cHVDSXc2cEZwSUZHUDFlS0JSdTkxcVpqTGlQTy1RV19wbkhCNDNzMXhnd0NpaDA3OEZSTlpsMW0xNUxaWXp1MEJYMjhHVVQ4anJzZlMtbjI1SXFqZVhvOEgxWjhLUjBxa0pwTmkyclE?oc=5"
     }
    ]
   }
