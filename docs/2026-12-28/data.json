@@ -1,7 +1,7 @@
 {
  "week_start": "2026-12-28",
  "week_end": "2027-01-03",
- "updated_at": "2026-12-28 10:54",
+ "updated_at": "2026-12-29 13:07",
  "items": [
   {
    "date": "2027-01-01",
@@ -62,7 +62,7 @@
    "symbol": "GOOGL",
    "name": "알파벳",
    "name_en": "Alphabet Inc.",
-   "cap_usd_b": 3601.0
+   "cap_usd_b": 3567.2
   },
   {
    "symbol": "MSFT",
@@ -98,7 +98,7 @@
    "symbol": "TSM",
    "name": "TSMC",
    "name_en": "Taiwan Semiconductor Manufacturing Company Limited",
-   "cap_usd_b": 1805.5
+   "cap_usd_b": 1805.0
   },
   {
    "symbol": "TSLA",
@@ -131,16 +131,16 @@
    "cap_usd_b": 859.5
   },
   {
+   "symbol": "V",
+   "name": "비자",
+   "name_en": "Visa Inc.",
+   "cap_usd_b": 829.0
+  },
+  {
    "symbol": "JPM",
    "name": "JP모건",
    "name_en": "JPMorgan Chase & Co.",
    "cap_usd_b": 827.2
-  },
-  {
-   "symbol": "V",
-   "name": "비자",
-   "name_en": "Visa Inc.",
-   "cap_usd_b": 793.4
   },
   {
    "symbol": "AMD",
@@ -167,16 +167,16 @@
    "cap_usd_b": 597.2
   },
   {
+   "symbol": "ASML",
+   "name": "ASML",
+   "name_en": "ASML Holding N.V.",
+   "cap_usd_b": 544.2
+  },
+  {
    "symbol": "CSCO",
    "name": "시스코",
    "name_en": "Cisco Systems Inc",
    "cap_usd_b": 525.3
-  },
-  {
-   "symbol": "ASML",
-   "name": "ASML",
-   "name_en": "ASML Holding N.V.",
-   "cap_usd_b": 521.9
   },
   {
    "symbol": "ABBV",
@@ -436,181 +436,181 @@
    "code": "005930",
    "name": "삼성전자",
    "market": "KOSPI",
-   "cap_krw_eok": 10534994
+   "cap_krw_eok": 10552533
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
    "market": "KOSPI",
-   "cap_krw_eok": 8085782
+   "cap_krw_eok": 8234209
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
    "market": "KOSPI",
-   "cap_krw_eok": 914233
+   "cap_krw_eok": 934022
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
    "market": "KOSPI",
-   "cap_krw_eok": 809640
+   "cap_krw_eok": 813150
   },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
    "market": "KOSPI",
-   "cap_krw_eok": 718702
+   "cap_krw_eok": 704134
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "market": "KOSPI",
-   "cap_krw_eok": 678966
+   "cap_krw_eok": 682700
   },
   {
    "code": "005380",
    "name": "현대차",
    "market": "KOSPI",
-   "cap_krw_eok": 631763
+   "cap_krw_eok": 646006
   },
   {
    "code": "032830",
    "name": "삼성생명",
    "market": "KOSPI",
-   "cap_krw_eok": 543000
+   "cap_krw_eok": 544000
   },
   {
    "code": "068270",
    "name": "셀트리온",
    "market": "KOSPI",
-   "cap_krw_eok": 517648
+   "cap_krw_eok": 516487
   },
   {
    "code": "105560",
    "name": "KB금융",
    "market": "KOSPI",
-   "cap_krw_eok": 513588
+   "cap_krw_eok": 508977
   },
   {
    "code": "028260",
    "name": "삼성물산",
    "market": "KOSPI",
-   "cap_krw_eok": 510828
+   "cap_krw_eok": 500287
   },
   {
    "code": "000270",
    "name": "기아",
    "market": "KOSPI",
-   "cap_krw_eok": 430626
+   "cap_krw_eok": 423989
   },
   {
    "code": "012330",
    "name": "현대모비스",
    "market": "KOSPI",
-   "cap_krw_eok": 406887
-  },
-  {
-   "code": "055550",
-   "name": "신한지주",
-   "market": "KOSPI",
-   "cap_krw_eok": 402270
+   "cap_krw_eok": 410031
   },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
    "market": "KOSPI",
-   "cap_krw_eok": 377444
+   "cap_krw_eok": 400905
+  },
+  {
+   "code": "055550",
+   "name": "신한지주",
+   "market": "KOSPI",
+   "cap_krw_eok": 400419
   },
   {
    "code": "034730",
    "name": "SK",
    "market": "KOSPI",
-   "cap_krw_eok": 368314
-  },
-  {
-   "code": "034020",
-   "name": "두산에너빌리티",
-   "market": "KOSPI",
-   "cap_krw_eok": 345262
+   "cap_krw_eok": 377739
   },
   {
    "code": "006400",
    "name": "삼성SDI",
    "market": "KOSPI",
-   "cap_krw_eok": 330261
+   "cap_krw_eok": 355755
+  },
+  {
+   "code": "034020",
+   "name": "두산에너빌리티",
+   "market": "KOSPI",
+   "cap_krw_eok": 354230
   },
   {
    "code": "086790",
    "name": "하나금융지주",
    "market": "KOSPI",
-   "cap_krw_eok": 306487
+   "cap_krw_eok": 307025
   },
   {
    "code": "329180",
    "name": "HD현대중공업",
    "market": "KOSPI",
-   "cap_krw_eok": 287069
+   "cap_krw_eok": 296515
   },
   {
    "code": "066570",
    "name": "LG전자",
    "market": "KOSPI",
-   "cap_krw_eok": 279312
+   "cap_krw_eok": 275416
   },
   {
    "code": "000810",
    "name": "삼성화재",
    "market": "KOSPI",
-   "cap_krw_eok": 269671
+   "cap_krw_eok": 266992
   },
   {
    "code": "035420",
    "name": "NAVER",
    "market": "KOSPI",
-   "cap_krw_eok": 249616
-  },
-  {
-   "code": "018260",
-   "name": "삼성에스디에스",
-   "market": "KOSPI",
-   "cap_krw_eok": 236305
+   "cap_krw_eok": 248981
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
    "market": "KOSPI",
-   "cap_krw_eok": 231450
+   "cap_krw_eok": 240150
   },
   {
    "code": "138040",
    "name": "메리츠금융지주",
    "market": "KOSPI",
-   "cap_krw_eok": 225082
+   "cap_krw_eok": 229098
+  },
+  {
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "market": "KOSPI",
+   "cap_krw_eok": 225089
   },
   {
    "code": "011200",
    "name": "HMM",
    "market": "KOSPI",
-   "cap_krw_eok": 223547
+   "cap_krw_eok": 223076
   },
   {
    "code": "316140",
    "name": "우리금융지주",
    "market": "KOSPI",
-   "cap_krw_eok": 222861
+   "cap_krw_eok": 221755
   },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
    "market": "KOSPI",
-   "cap_krw_eok": 222669
+   "cap_krw_eok": 221480
   },
   {
-   "code": "010130",
-   "name": "고려아연",
+   "code": "298040",
+   "name": "효성중공업",
    "market": "KOSPI",
-   "cap_krw_eok": 205390
+   "cap_krw_eok": 212227
   }
  ]
 }
