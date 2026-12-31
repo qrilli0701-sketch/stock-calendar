@@ -1,7 +1,7 @@
 {
  "week_start": "2026-12-28",
  "week_end": "2027-01-03",
- "updated_at": "2026-12-30 11:23",
+ "updated_at": "2026-12-31 11:09",
  "items": [
   {
    "date": "2027-01-01",
@@ -56,67 +56,67 @@
    "symbol": "AAPL",
    "name": "애플",
    "name_en": "Apple Inc.",
-   "cap_usd_b": 4995.6
+   "cap_usd_b": 4990.4
   },
   {
    "symbol": "GOOGL",
    "name": "알파벳",
    "name_en": "Alphabet Inc.",
-   "cap_usd_b": 3510.6
+   "cap_usd_b": 3467.5
   },
   {
    "symbol": "MSFT",
    "name": "마이크로소프트",
    "name_en": "Microsoft Corporation",
-   "cap_usd_b": 3443.7
+   "cap_usd_b": 3429.7
   },
   {
    "symbol": "NVDA",
    "name": "엔비디아",
    "name_en": "Nvidia Corp",
-   "cap_usd_b": 3404.4
+   "cap_usd_b": 3362.6
   },
   {
    "symbol": "AMZN",
    "name": "아마존",
    "name_en": "Amazon.com Inc",
-   "cap_usd_b": 2963.2
+   "cap_usd_b": 2962.7
   },
   {
    "symbol": "AVGO",
    "name": "브로드컴",
    "name_en": "Broadcom Inc",
-   "cap_usd_b": 1933.3
+   "cap_usd_b": 1903.9
   },
   {
    "symbol": "META",
    "name": "메타",
    "name_en": "Meta Platforms, Inc.",
-   "cap_usd_b": 1863.8
+   "cap_usd_b": 1845.8
   },
   {
    "symbol": "TSM",
    "name": "TSMC",
    "name_en": "Taiwan Semiconductor Manufacturing Company Limited",
-   "cap_usd_b": 1776.8
+   "cap_usd_b": 1770.6
   },
   {
    "symbol": "TSLA",
    "name": "테슬라",
    "name_en": "Tesla Inc",
-   "cap_usd_b": 1525.1
+   "cap_usd_b": 1518.8
   },
   {
    "symbol": "LLY",
    "name": "일라이릴리",
    "name_en": "Eli Lilly and Company",
-   "cap_usd_b": 1266.5
+   "cap_usd_b": 1270.4
   },
   {
    "symbol": "BRK.B",
    "name": "버크셔해서웨이",
    "name_en": "Berkshire Hathaway Inc",
-   "cap_usd_b": 1252.2
+   "cap_usd_b": 1254.7
   },
   {
    "symbol": "WMT",
@@ -125,28 +125,28 @@
    "cap_usd_b": 964.3
   },
   {
-   "symbol": "MU",
-   "name": "마이크론",
-   "name_en": "Micron Technology, Inc",
-   "cap_usd_b": 843.8
-  },
-  {
    "symbol": "V",
    "name": "비자",
    "name_en": "Visa Inc.",
-   "cap_usd_b": 828.4
+   "cap_usd_b": 828.0
   },
   {
    "symbol": "JPM",
    "name": "JP모건",
    "name_en": "JPMorgan Chase & Co.",
-   "cap_usd_b": 827.0
+   "cap_usd_b": 826.4
+  },
+  {
+   "symbol": "MU",
+   "name": "마이크론",
+   "name_en": "Micron Technology, Inc",
+   "cap_usd_b": 805.4
   },
   {
    "symbol": "AMD",
    "name": "AMD",
    "name_en": "Advanced Micro Devices, Inc.",
-   "cap_usd_b": 794.0
+   "cap_usd_b": 782.2
   },
   {
    "symbol": "XOM",
@@ -158,103 +158,103 @@
    "symbol": "JNJ",
    "name": "존슨앤드존슨",
    "name_en": "Johnson & Johnson",
-   "cap_usd_b": 623.8
+   "cap_usd_b": 625.4
   },
   {
    "symbol": "MA",
    "name": "마스터카드",
    "name_en": "Mastercard Incorporated",
-   "cap_usd_b": 594.2
-  },
-  {
-   "symbol": "ASML",
-   "name": "ASML",
-   "name_en": "ASML Holding N.V.",
-   "cap_usd_b": 533.8
+   "cap_usd_b": 595.2
   },
   {
    "symbol": "CSCO",
    "name": "시스코",
    "name_en": "Cisco Systems Inc",
-   "cap_usd_b": 521.2
+   "cap_usd_b": 532.0
+  },
+  {
+   "symbol": "ASML",
+   "name": "ASML",
+   "name_en": "ASML Holding N.V.",
+   "cap_usd_b": 530.9
   },
   {
    "symbol": "ABBV",
    "name": "애브비",
    "name_en": "AbbVie Inc.",
-   "cap_usd_b": 518.3
+   "cap_usd_b": 521.5
   },
   {
    "symbol": "PLTR",
    "name": "팔란티어",
    "name_en": "Palantir Technologies Inc.",
-   "cap_usd_b": 498.3
+   "cap_usd_b": 502.5
   },
   {
    "symbol": "COST",
    "name": "코스트코",
    "name_en": "Costco Wholesale Corp",
-   "cap_usd_b": 467.3
+   "cap_usd_b": 469.0
   },
   {
    "symbol": "CVX",
    "name": "셰브론",
    "name_en": "Chevron Corporation",
-   "cap_usd_b": 419.0
+   "cap_usd_b": 422.8
   },
   {
    "symbol": "KO",
    "name": "코카콜라",
    "name_en": "The Coca-Cola Company",
-   "cap_usd_b": 408.1
+   "cap_usd_b": 407.4
   },
   {
    "symbol": "PG",
    "name": "P&G",
    "name_en": "The Procter & Gamble Company",
-   "cap_usd_b": 406.4
+   "cap_usd_b": 406.3
   },
   {
    "symbol": "GE",
    "name": "GE에어로스페이스",
    "name_en": "General Electric Company",
-   "cap_usd_b": 371.2
+   "cap_usd_b": 366.3
   },
   {
    "symbol": "ORCL",
    "name": "오라클",
    "name_en": "Oracle Corporation",
-   "cap_usd_b": 369.5
+   "cap_usd_b": 361.9
   },
   {
    "symbol": "HD",
    "name": "홈디포",
    "name_en": "Home Depot, Inc",
-   "cap_usd_b": 330.8
+   "cap_usd_b": 329.7
   },
   {
    "symbol": "BAC",
    "name": "뱅크오브아메리카",
    "name_en": "Bank of America Corporation",
-   "cap_usd_b": 325.9
+   "cap_usd_b": 325.6
   },
   {
    "symbol": "UNH",
    "name": "유나이티드헬스",
    "name_en": "UnitedHealth Group Incorporated",
-   "cap_usd_b": 318.3
+   "cap_usd_b": 317.1
   },
   {
    "symbol": "INTC",
    "name": "인텔",
    "name_en": "Intel Corp",
-   "cap_usd_b": 310.6
+   "cap_usd_b": 305.6
   },
   {
    "symbol": "ANET",
    "name": "아리스타",
    "name_en": "Arista Networks, Inc.",
-   "cap_usd_b": 296.5
+   "cap_usd_b": 294.0
   },
   {
    "symbol": "PM",
@@ -266,43 +266,31 @@
    "symbol": "RTX",
    "name": "RTX",
    "name_en": "RTX Corporation",
-   "cap_usd_b": 283.7
-  },
-  {
-   "symbol": "CAT",
-   "name": "캐터필러",
-   "name_en": "Caterpillar Inc",
-   "cap_usd_b": 268.3
+   "cap_usd_b": 282.0
   },
   {
    "symbol": "IBM",
    "name": "IBM",
    "name_en": "International Business Machines Corp",
-   "cap_usd_b": 266.3
+   "cap_usd_b": 268.9
   },
   {
-   "symbol": "NFLX",
-   "name": "넷플릭스",
-   "name_en": "Netflix, Inc.",
-   "cap_usd_b": 265.3
+   "symbol": "CAT",
+   "name": "캐터필러",
+   "name_en": "Caterpillar Inc",
+   "cap_usd_b": 267.2
   },
   {
    "symbol": "MS",
    "name": "모건스탠리",
    "name_en": "Morgan Stanley",
-   "cap_usd_b": 262.5
+   "cap_usd_b": 260.7
   },
   {
-   "symbol": "AMAT",
-   "name": "어플라이드머티어리얼즈",
-   "name_en": "Applied Materials, Inc.",
-   "cap_usd_b": 239.3
-  },
-  {
-   "symbol": "GS",
-   "name": "골드만삭스",
-   "name_en": "The Goldman Sachs Group, Inc.",
-   "cap_usd_b": 235.8
+   "symbol": "NFLX",
+   "name": "넷플릭스",
+   "name_en": "Netflix, Inc.",
+   "cap_usd_b": 258.8
   },
   {
    "symbol": "WFC",
@@ -314,85 +302,97 @@
    "symbol": "LIN",
    "name": "린데",
    "name_en": "Linde PLC",
-   "cap_usd_b": 234.3
+   "cap_usd_b": 235.0
   },
   {
-   "symbol": "LRCX",
-   "name": "램리서치",
-   "name_en": "Lam Research Corporation",
-   "cap_usd_b": 232.3
+   "symbol": "GS",
+   "name": "골드만삭스",
+   "name_en": "The Goldman Sachs Group, Inc.",
+   "cap_usd_b": 234.7
+  },
+  {
+   "symbol": "AMAT",
+   "name": "어플라이드머티어리얼즈",
+   "name_en": "Applied Materials, Inc.",
+   "cap_usd_b": 234.6
   },
   {
    "symbol": "DIS",
    "name": "디즈니",
    "name_en": "The Walt Disney Company",
-   "cap_usd_b": 231.1
+   "cap_usd_b": 231.4
+  },
+  {
+   "symbol": "LRCX",
+   "name": "램리서치",
+   "name_en": "Lam Research Corporation",
+   "cap_usd_b": 226.4
   },
   {
    "symbol": "AXP",
    "name": "아메리칸익스프레스",
    "name_en": "American Express Company",
-   "cap_usd_b": 205.8
+   "cap_usd_b": 205.1
   },
   {
    "symbol": "MCD",
    "name": "맥도날드",
    "name_en": "McDonald's Corp",
-   "cap_usd_b": 203.1
+   "cap_usd_b": 204.8
   },
   {
    "symbol": "PEP",
    "name": "펩시코",
    "name_en": "PepsiCo, Inc.",
-   "cap_usd_b": 192.6
+   "cap_usd_b": 193.3
   },
   {
    "symbol": "ABT",
    "name": "애보트",
    "name_en": "Abbott Laboratories",
-   "cap_usd_b": 186.2
-  },
-  {
-   "symbol": "KLAC",
-   "name": "KLA",
-   "name_en": "KLA Corporation",
-   "cap_usd_b": 184.7
+   "cap_usd_b": 185.3
   },
   {
    "symbol": "TMUS",
    "name": "T모바일",
    "name_en": "T-Mobile US Inc",
-   "cap_usd_b": 181.4
+   "cap_usd_b": 181.8
+  },
+  {
+   "symbol": "KLAC",
+   "name": "KLA",
+   "name_en": "KLA Corporation",
+   "cap_usd_b": 181.7
   },
   {
    "symbol": "QCOM",
    "name": "퀄컴",
    "name_en": "QUALCOMM Incorporated",
-   "cap_usd_b": 175.9
-  },
-  {
-   "symbol": "APP",
-   "name": "앱러빈",
-   "name_en": "Applovin Corp",
-   "cap_usd_b": 165.3
+   "cap_usd_b": 174.5
   },
   {
    "symbol": "T",
    "name": "AT&T",
    "name_en": "AT&T Inc.",
-   "cap_usd_b": 164.9
+   "cap_usd_b": 164.4
   },
   {
    "symbol": "SCHW",
    "name": "찰스슈왑",
    "name_en": "The Charles Schwab Corporation",
-   "cap_usd_b": 164.3
+   "cap_usd_b": 163.8
+  },
+  {
+   "symbol": "APP",
+   "name": "앱러빈",
+   "name_en": "Applovin Corp",
+   "cap_usd_b": 163.7
   },
   {
    "symbol": "ISRG",
    "name": "인튜이티브서지컬",
    "name_en": "Intuitive Surgical, Inc.",
-   "cap_usd_b": 151.3
+   "cap_usd_b": 149.9
   },
   {
    "symbol": "BX",
@@ -401,34 +401,34 @@
    "cap_usd_b": 142.3
   },
   {
-   "symbol": "UBER",
-   "name": "우버",
-   "name_en": "Uber Technologies, Inc.",
-   "cap_usd_b": 124.3
-  },
-  {
    "symbol": "CRM",
    "name": "세일즈포스",
    "name_en": "Salesforce, Inc.",
-   "cap_usd_b": 124.2
+   "cap_usd_b": 124.4
+  },
+  {
+   "symbol": "UBER",
+   "name": "우버",
+   "name_en": "Uber Technologies, Inc.",
+   "cap_usd_b": 120.2
   },
   {
    "symbol": "BKNG",
    "name": "부킹홀딩스",
    "name_en": "Booking Holdings Inc.",
-   "cap_usd_b": 112.7
+   "cap_usd_b": 111.0
   },
   {
    "symbol": "NOW",
    "name": "서비스나우",
    "name_en": "ServiceNow, Inc.",
-   "cap_usd_b": 82.6
+   "cap_usd_b": 83.3
   },
   {
    "symbol": "INTU",
    "name": "인튜이트",
    "name_en": "Intuit Inc.",
-   "cap_usd_b": 73.8
+   "cap_usd_b": 73.2
   }
  ],
  "kr_ranking": [
@@ -436,163 +436,163 @@
    "code": "005930",
    "name": "삼성전자",
    "market": "KOSPI",
-   "cap_krw_eok": 10271912
+   "cap_krw_eok": 10318682
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
    "market": "KOSPI",
-   "cap_krw_eok": 7877276
+   "cap_krw_eok": 7979762
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
    "market": "KOSPI",
-   "cap_krw_eok": 887849
+   "cap_krw_eok": 903679
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
    "market": "KOSPI",
-   "cap_krw_eok": 850590
+   "cap_krw_eok": 854100
   },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
    "market": "KOSPI",
-   "cap_krw_eok": 748810
+   "cap_krw_eok": 771148
   },
   {
    "code": "005380",
    "name": "현대차",
    "market": "KOSPI",
-   "cap_krw_eok": 643971
+   "cap_krw_eok": 648041
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "market": "KOSPI",
-   "cap_krw_eok": 637524
-  },
-  {
-   "code": "032830",
-   "name": "삼성생명",
-   "market": "KOSPI",
-   "cap_krw_eok": 531000
+   "cap_krw_eok": 644793
   },
   {
    "code": "068270",
    "name": "셀트리온",
    "market": "KOSPI",
-   "cap_krw_eok": 526933
+   "cap_krw_eok": 538540
+  },
+  {
+   "code": "032830",
+   "name": "삼성생명",
+   "market": "KOSPI",
+   "cap_krw_eok": 538000
   },
   {
    "code": "105560",
    "name": "KB금융",
    "market": "KOSPI",
-   "cap_krw_eok": 508622
+   "cap_krw_eok": 505075
   },
   {
    "code": "028260",
    "name": "삼성물산",
    "market": "KOSPI",
-   "cap_krw_eok": 477584
+   "cap_krw_eok": 484070
   },
   {
    "code": "000270",
    "name": "기아",
    "market": "KOSPI",
-   "cap_krw_eok": 426331
+   "cap_krw_eok": 423989
   },
   {
    "code": "012330",
    "name": "현대모비스",
    "market": "KOSPI",
-   "cap_krw_eok": 415420
+   "cap_krw_eok": 416768
   },
   {
    "code": "055550",
    "name": "신한지주",
    "market": "KOSPI",
-   "cap_krw_eok": 401807
+   "cap_krw_eok": 399030
   },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
    "market": "KOSPI",
-   "cap_krw_eok": 384663
+   "cap_krw_eok": 386726
   },
   {
    "code": "034730",
    "name": "SK",
    "market": "KOSPI",
-   "cap_krw_eok": 371939
+   "cap_krw_eok": 375564
   },
   {
    "code": "006400",
    "name": "삼성SDI",
    "market": "KOSPI",
-   "cap_krw_eok": 358459
+   "cap_krw_eok": 364640
   },
   {
    "code": "034020",
    "name": "두산에너빌리티",
    "market": "KOSPI",
-   "cap_krw_eok": 354230
+   "cap_krw_eok": 359355
   },
   {
    "code": "086790",
    "name": "하나금융지주",
    "market": "KOSPI",
-   "cap_krw_eok": 307563
+   "cap_krw_eok": 305680
   },
   {
    "code": "329180",
    "name": "HD현대중공업",
    "market": "KOSPI",
-   "cap_krw_eok": 295466
+   "cap_krw_eok": 295991
   },
   {
    "code": "066570",
    "name": "LG전자",
    "market": "KOSPI",
-   "cap_krw_eok": 273793
+   "cap_krw_eok": 274280
   },
   {
    "code": "000810",
    "name": "삼성화재",
    "market": "KOSPI",
-   "cap_krw_eok": 268331
+   "cap_krw_eok": 268778
   },
   {
    "code": "035420",
    "name": "NAVER",
    "market": "KOSPI",
-   "cap_krw_eok": 250726
-  },
-  {
-   "code": "138040",
-   "name": "메리츠금융지주",
-   "market": "KOSPI",
-   "cap_krw_eok": 236964
+   "cap_krw_eok": 246442
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
    "market": "KOSPI",
-   "cap_krw_eok": 235200
+   "cap_krw_eok": 235500
   },
   {
-   "code": "018260",
-   "name": "삼성에스디에스",
+   "code": "138040",
+   "name": "메리츠금융지주",
    "market": "KOSPI",
-   "cap_krw_eok": 232051
+   "cap_krw_eok": 232111
   },
   {
    "code": "011200",
    "name": "HMM",
    "market": "KOSPI",
-   "cap_krw_eok": 232037
+   "cap_krw_eok": 231565
+  },
+  {
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "market": "KOSPI",
+   "cap_krw_eok": 231277
   },
   {
    "code": "005490",
@@ -604,13 +604,13 @@
    "code": "316140",
    "name": "우리금융지주",
    "market": "KOSPI",
-   "cap_krw_eok": 224334
+   "cap_krw_eok": 221387
   },
   {
-   "code": "267260",
-   "name": "HD현대일렉트릭",
+   "code": "298040",
+   "name": "효성중공업",
    "market": "KOSPI",
-   "cap_krw_eok": 206550
+   "cap_krw_eok": 207471
   }
  ]
 }
